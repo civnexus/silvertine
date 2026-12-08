@@ -138,7 +138,6 @@
 .case-links a, .case-site {
   display: inline-flex;
   align-items: center;
-  gap: .5em;
   min-height: 44px;
   text-decoration: underline;
   text-underline-offset: .3em;
