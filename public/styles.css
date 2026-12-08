@@ -126,35 +126,23 @@
 .contact .closing-signature { padding-block: clamp(1rem,3vw,3rem); }
 .contact .closing-mark { width: 70px; height: 70px; }
 
-.application-list {
-  display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: clamp(1.75rem,4vw,4rem);
-  margin-top: clamp(2rem,4vw,4rem);
-}
-.application-list article {
-  display: flex;
-  align-items: start;
-  flex-direction: column;
-  border-top: 1px solid var(--line);
-  padding-top: 1.4rem;
-}
-.application-list h3 {
-  font: 400 clamp(1.85rem,2.9vw,3rem)/1.1 var(--serif);
-  margin: .9rem 0;
-  letter-spacing: -.03em;
-}
-.application-list p { color: #c1ccce; }
-.application-list a {
+.project-detail { margin-top: 1.5rem; border-top: 1px solid var(--line); }
+.project-detail summary { cursor: pointer; padding: 1rem 0; }
+
+
+.core-figure { margin: 1.5rem 0 0; }
+.core-figure img { width: 100%; }
+.applications { padding: clamp(3rem,7vw,6rem) 0 2rem; }
+.applications h2 { font-size: clamp(2.8rem,5vw,4.6rem); }
+.case-links { display: flex; flex-wrap: wrap; gap: .25rem 2rem; margin-top: 1rem; }
+.case-links a, .case-site {
   display: inline-flex;
   align-items: center;
-  gap: .6rem;
+  gap: .5em;
   min-height: 44px;
-  margin-top: auto;
-  padding-top: 1rem;
   text-decoration: underline;
   text-underline-offset: .3em;
 }
-.project-detail { margin-top: 1.5rem; border-top: 1px solid var(--line); }
-.project-detail summary { cursor: pointer; padding: 1rem 0; }
-@media(max-width: 800px) { .application-list { grid-template-columns: 1fr; } }
+@media (min-width: 850px) {
+  .case-methods-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
