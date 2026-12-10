@@ -148,3 +148,7 @@
 
 .summit-archive { margin: 0; background: var(--night); }
 .summit-archive img { display: block; width: 100%; height: auto; }
+
+.case-heading .eyebrow { color: #d3be9e; }
+.case-study .mission-figure { max-width: 54rem; }
+.case-study .mission-figure img { aspect-ratio: auto; }
