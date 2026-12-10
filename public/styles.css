@@ -142,21 +142,15 @@
   text-decoration: underline;
   text-underline-offset: .3em;
 }
-@media (min-width: 850px) {
-  .case-methods-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
-
 .summit-archive { margin: 0; background: var(--night); }
 .summit-archive img { display: block; width: 100%; height: auto; }
 
 .case-heading .eyebrow { color: #d3be9e; }
-.case-study .mission-figure { max-width: 54rem; }
-.case-study .mission-figure img { aspect-ratio: auto; }
 
 .case-study { padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
 .case-layout {
   display: grid;
-  align-items: start;
+  align-items: center;
   gap: 1.5rem;
   border-top: 1px solid var(--line);
   padding-top: clamp(1.75rem, 4vw, 3.25rem);
@@ -175,3 +169,17 @@
   .case-layout-reverse > div { grid-column: 2; grid-row: 1; }
   .case-layout-reverse > figure { grid-column: 1; grid-row: 1; }
 }
+
+.core-panel { text-align: center; }
+.core-panel h2 { max-width: none; text-wrap: balance; }
+.core-panel .perspective-statement { margin: 1rem auto 0; }
+.core-panel .core-figure { margin: clamp(1.75rem, 4vw, 3.5rem) 0 0; }
+.core-figure img { display: block; height: auto; }
+.approach { padding-bottom: clamp(3rem, 7vw, 6rem); }
+.approach .case-layout { border-color: #ccd1cf; }
+.approach .case-heading p { margin-top: 1rem; max-width: 55ch; }
+.case-layout .mission-figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+.project-detail summary { display: flex; align-items: center; gap: .65rem; list-style: none; width: fit-content; }
+.project-detail summary::-webkit-details-marker { display: none; }
+.project-detail summary::before { content: "+" / ""; }
+.project-detail[open] summary::before { content: "−" / ""; }
