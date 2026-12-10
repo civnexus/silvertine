@@ -145,3 +145,6 @@
 @media (min-width: 850px) {
   .case-methods-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+
+.summit-archive { margin: 0; background: var(--night); }
+.summit-archive img { display: block; width: 100%; height: auto; }
