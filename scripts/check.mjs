@@ -9,7 +9,11 @@ const paths=new Set();
 for(const m of html.matchAll(/(?:src|href)="(\/[^"#]*)"/g)) paths.add(m[1]);
 for(const m of html.matchAll(/srcset="([^"]+)"/g)) for(const item of m[1].split(',')) paths.add(item.trim().split(/\s+/)[0]);
 for(const m of css.matchAll(/url\(['"]?(\/[^'")]+)/g)) paths.add(m[1]);
-for(const path of paths) if(path!=='/') assert.ok((await stat(join(root,path))).isFile(),`Missing ${path}`);
+for (const path of paths) {
+  if (path === '/') continue;
+  const publicPath = path === '/apex' ? '/apex.html' : path;
+  assert.ok((await stat(join(root, publicPath))).isFile(), `Missing ${path}`);
+}
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(ids.length,new Set(ids).size,'Duplicate IDs');
 for(const m of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]),`Broken anchor ${m[1]}`);
