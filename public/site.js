@@ -19,5 +19,5 @@ document.addEventListener('keydown', event => {
 document.addEventListener('click', event => {
   if (!event.target.closest('.site-header')) closeMenu();
 });
-matchMedia('(min-width: 601px)').addEventListener('change', () => closeMenu());
+matchMedia('(width > 800px)').addEventListener('change', () => closeMenu());
 document.querySelector('#year').textContent = new Date().getFullYear();
