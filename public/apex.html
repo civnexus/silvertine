@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#131b1e">
+  <meta name="theme-color" content="#0a111c">
   <title>Silvertine Apex | Business Applications</title>
   <meta name="description" content="Silvertine Apex is a series of business applications in development for the modern executive.">
   <link rel="canonical" href="https://silvertine.si/apex">
@@ -30,6 +30,7 @@
   <meta name="twitter:image:alt" content="An executive workstation overlooking the city at blue hour.">
   <link rel="preload" href="/assets/display.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/apex.css">
   <script src="/site.js" defer></script>
 </head>
 <body class="apex">
@@ -39,9 +40,8 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span class="menu-label">Menu</span><span class="menu-glyph" aria-hidden="true"><i></i><i></i></span></button>
     <nav class="navigation" id="navigation" aria-label="Main navigation">
       <a href="/apex" aria-current="page">Apex</a>
-      <a href="/#focus">Case studies</a>
-      <a href="/#skunkworks">Skunkworks</a>
-      <a href="/#perspective">Technology</a>
+      <a href="#applications">Applications</a>
+      <a href="#private-web">Private web</a>
       <a class="nav-contact" href="#contact">Private enquiries</a>
     </nav>
   </header>
@@ -51,6 +51,7 @@
         <div class="case-heading">
           <h1 id="apex-title">Silvertine <em>Apex</em></h1>
           <p>Business applications for the modern executive.</p>
+          <p class="apex-lead">Manage money across borders, keep track of the relationships that matter, and turn incoming requests into work your team can act on.</p>
           <a class="case-site" href="#applications">Explore the series</a>
         </div>
         <figure class="mission-figure">
@@ -58,22 +59,42 @@
         </figure>
       </div>
     </section>
-    <section class="section-light apex-series" id="applications" aria-labelledby="series-title">
+    <section class="section-dark apex-series" id="applications" aria-labelledby="series-title">
       <div class="wrap">
-        <h2 id="series-title">In development</h2>
-        <div class="case-methods">
+        <div class="apex-section-heading">
+          <h2 id="series-title">Applications</h2>
+          <p>Three applications in development for the work that crosses desks, teams, and borders.</p>
+        </div>
+        <div class="apex-product-grid">
           <article>
             <h3>Cross-border finance</h3>
-            <p>Tools to move and manage business funds across borders.</p>
+            <p>See where business funds are held, prepare transfers, and track payments across markets from one workspace.</p>
           </article>
           <article>
             <h3>Business networks</h3>
-            <p>A native CRM concept that uses Silvertine SI to surface meaningful changes in your professional network and help you decide whom to follow up with.</p>
+            <p>A native CRM concept for keeping track of professional relationships. Silvertine SI would surface meaningful changes in your network and bring the context for a follow-up into view.</p>
           </article>
           <article>
             <h3>Data collection and routing</h3>
-            <p>Tools that let incoming submissions trigger a workflow to gather context, route requests, and follow up.</p>
+            <p>Use forms to start a workflow. Silvertine SI can gather context from a submission, route it to the right person or system, and initiate the next step.</p>
           </article>
+        </div>
+      </div>
+    </section>
+    <section class="section-dark apex-protocol" id="private-web" aria-labelledby="private-web-title">
+      <div class="wrap case-layout">
+        <div class="case-heading">
+          <h2 id="private-web-title">Private web protocols</h2>
+          <p>Silvertine is developing secure private web protocols around top-level domains outside the public domain market. Within a managed namespace, participating organizations could assign second-level domains to users and teams under a consistent set of rules.</p>
+          <p>The proposed design binds each name to an account. Administrators would be able to issue, reassign, or retire names as membership changes. Access to a workspace would depend on the account’s permissions.</p>
+        </div>
+        <div class="apex-namespace">
+          <h3>Illustrative name assignments</h3>
+          <dl>
+            <div><dt>Private top-level domain</dt><dd><code>.example</code></dd></div>
+            <div><dt>Assigned to a user</dt><dd><code>mara.example</code></dd></div>
+            <div><dt>Assigned to a team</dt><dd><code>treasury.example</code></dd></div>
+          </dl>
         </div>
       </div>
     </section>

@@ -1,0 +1,59 @@
+.apex {
+  --night: #0a111c;
+  --paper: #ebf0f7;
+  --silver: #b9cbea;
+  --line: #293a51;
+  --apex-muted: #b7c6da;
+  --apex-panel: #121d2e;
+  color: var(--paper);
+  color-scheme: dark;
+  background: var(--night);
+}
+
+.apex .site-header {
+  position: relative;
+  background: #0b1422;
+  border-bottom: 1px solid var(--line);
+}
+.apex .navigation [aria-current="page"] {
+  color: var(--silver);
+  text-decoration: underline;
+  text-underline-offset: .4em;
+}
+.apex .skip-link { color: #0a111c; }
+.apex-intro, .apex-series, .apex-protocol { padding-block: clamp(3rem, 7vw, 6rem); }
+.apex-intro { background: radial-gradient(ellipse at 85% 10%, #182c48, var(--night) 70%); }
+.apex-intro .case-layout, .apex-protocol .case-layout { border: 0; padding-top: 0; }
+.apex-intro h1 { font-size: clamp(3rem, 5.7vw, 5.5rem); }
+.apex-intro h1 em { color: var(--silver); }
+.apex-intro .case-heading > p { font-size: 1.15rem; }
+.apex-intro .case-heading .apex-lead { font-size: 1rem; }
+.apex-intro .case-site { margin-top: 1rem; color: var(--silver); }
+.apex-intro .mission-figure img { aspect-ratio: 16 / 10; }
+
+.apex-series { background: #0e1929; }
+.apex-section-heading h2 { font-size: clamp(2.5rem, 4.5vw, 4rem); }
+.apex-section-heading p { margin-block: .75rem 2rem; }
+.apex-section-heading p, .apex-product-grid p, .apex-protocol p { color: var(--apex-muted); }
+.apex-product-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+.apex-product-grid article, .apex-namespace {
+  background: var(--apex-panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(1.15rem, 2vw, 1.65rem);
+}
+.apex-product-grid h3, .apex-namespace h3 { margin: 0 0 .7rem; font: 400 1.45rem/1.2 var(--serif); }
+.apex-namespace dl { margin: 0; }
+.apex-namespace dl > div { padding-block: .65rem; border-top: 1px solid var(--line); }
+.apex-namespace dt { color: var(--apex-muted); font-size: .84rem; }
+.apex-namespace dd { margin: .15rem 0 0; color: var(--silver); font-size: 1.05rem; }
+.apex .contact { background: #0e1929; }
+.apex .contact-email { border-color: var(--line); }
+.apex .site-footer { background: #0b1422; }
+
+@media (min-width: 850px) {
+  .apex-product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .apex .navigation { background: #0b1422; border-color: var(--line); }
+}
