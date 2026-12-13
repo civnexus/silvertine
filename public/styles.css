@@ -140,8 +140,6 @@
   text-decoration: underline;
   text-underline-offset: .3em;
 }
-.summit-archive { margin: 0; background: var(--night); }
-.summit-archive img { display: block; width: 100%; height: auto; }
 
 .case-heading .eyebrow { color: #d3be9e; }
 
@@ -161,7 +159,6 @@
 .case-layout .case-methods article { padding-block: .7rem; }
 .case-layout .case-methods h3 { font-size: 1.3rem; margin-bottom: .3rem; }
 .case-layout .mission-figure { margin: 0; }
-.summit-archive img { height: clamp(220px, 29vw, 430px); object-fit: cover; object-position: 76% 34%; }
 @media (min-width: 800px) {
   .case-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 5rem); }
   .case-layout-reverse > div { grid-column: 2; grid-row: 1; }
@@ -171,13 +168,13 @@
 .approach { padding-bottom: clamp(3rem, 7vw, 6rem); }
 .approach .case-layout { border-color: #ccd1cf; }
 .case-heading > p:not(.eyebrow) { margin-top: 1rem; max-width: 55ch; }
-.case-layout .mission-figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+.case-layout .mission-figure img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
 .project-detail summary { display: flex; align-items: center; gap: .65rem; list-style: none; width: fit-content; }
 .project-detail summary::-webkit-details-marker { display: none; }
 .project-detail summary::before { content: "+" / ""; }
 .project-detail[open] summary::before { content: "−" / ""; }
 
-main > section:not(.hero) .wrap, .summit-archive {
+main > section:not(.hero) .wrap {
   width: min(88%, 1080px);
   margin-inline: auto;
   padding-inline: 0;
@@ -191,5 +188,4 @@ main > section:not(.hero) .wrap, .summit-archive {
 .approach .mission-figure img,
 .workshop .mission-figure img,
 .technology .mission-figure img { aspect-ratio: 16 / 9; }
-.summit-archive { margin-bottom: clamp(2rem, 5vw, 4rem); }
 @media (max-width: 800px) {.menu-toggle{display:flex;align-items:center;gap:12px;min-width:70px;min-height:44px;padding:0;border:0;background:none;color:#fff;cursor:pointer;font-size:.8125rem}.menu-glyph{width:20px;display:grid;gap:5px}.menu-glyph i{height:1px;width:20px;background:currentColor;transition:transform .2s}.menu-toggle[aria-expanded=true] .menu-glyph i:first-child{transform:translateY(3px) rotate(45deg)}.menu-toggle[aria-expanded=true] .menu-glyph i:last-child{transform:translateY(-3px) rotate(-45deg)}.navigation{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 7% 28px;background:#131b1e;border-bottom:1px solid #526368;flex-direction:column;align-items:stretch;gap:8px;font-size:.9375rem}.navigation.is-open{display:flex}.navigation .nav-contact{margin-top:8px;justify-content:center}}
