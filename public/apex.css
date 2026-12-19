@@ -26,7 +26,7 @@
 .apex-intro .case-layout, .apex-protocol .case-layout { border: 0; padding-top: 0; }
 .apex-intro h1 { font-size: clamp(3rem, 5.7vw, 5.5rem); }
 .apex-intro h1 em { color: var(--silver); }
-.apex-intro .case-heading > p { font-size: 1.15rem; }
+.apex-intro .case-heading > p:not(.eyebrow) { font-size: 1.15rem; }
 .apex-intro .case-heading .apex-lead { font-size: 1rem; }
 .apex-intro .case-site { margin-top: 1rem; color: var(--silver); }
 .apex-intro .mission-figure img { aspect-ratio: 16 / 10; }

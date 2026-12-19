@@ -11,7 +11,7 @@ for(const m of html.matchAll(/srcset="([^"]+)"/g)) for(const item of m[1].split(
 for(const m of css.matchAll(/url\(['"]?(\/[^'")]+)/g)) paths.add(m[1]);
 for (const path of paths) {
   if (path === '/') continue;
-  const publicPath = path === '/apex' ? '/apex.html' : path;
+  const publicPath = ['/apex', '/genesis'].includes(path) ? `${path}.html` : path;
   assert.ok((await stat(join(root, publicPath))).isFile(), `Missing ${path}`);
 }
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
